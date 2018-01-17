@@ -8,7 +8,7 @@ Welcome to the BubbleWhammy wiki!
 * Controls and rules/timer on one side.
 * High score on the other side.
 
-## Technologies, Libraries, API:
+## Technologies and Architecture
 * Javascript, Canvas, HTML 5
 
 ## Wireframes:
